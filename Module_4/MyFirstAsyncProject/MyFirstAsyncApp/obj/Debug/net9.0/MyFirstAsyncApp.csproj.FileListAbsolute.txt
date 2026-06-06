@@ -1,0 +1,14 @@
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\bin\Debug\net9.0\MyFirstAsyncApp.exe
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\bin\Debug\net9.0\MyFirstAsyncApp.deps.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\bin\Debug\net9.0\MyFirstAsyncApp.runtimeconfig.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\bin\Debug\net9.0\MyFirstAsyncApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\bin\Debug\net9.0\MyFirstAsyncApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.AssemblyInfoInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.AssemblyInfo.cs
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.csproj.CoreCompileInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\refint\MyFirstAsyncApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\MyFirstAsyncApp.genruntimeconfig.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_4\MyFirstAsyncProject\MyFirstAsyncApp\obj\Debug\net9.0\ref\MyFirstAsyncApp.dll

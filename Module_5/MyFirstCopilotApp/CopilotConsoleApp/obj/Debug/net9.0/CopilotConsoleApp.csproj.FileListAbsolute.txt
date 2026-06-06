@@ -1,0 +1,14 @@
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\bin\Debug\net9.0\CopilotConsoleApp.exe
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\bin\Debug\net9.0\CopilotConsoleApp.deps.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\bin\Debug\net9.0\CopilotConsoleApp.runtimeconfig.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\bin\Debug\net9.0\CopilotConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\bin\Debug\net9.0\CopilotConsoleApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.AssemblyInfoInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.AssemblyInfo.cs
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.csproj.CoreCompileInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\refint\CopilotConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\CopilotConsoleApp.genruntimeconfig.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_5\MyFirstCopilotApp\CopilotConsoleApp\obj\Debug\net9.0\ref\CopilotConsoleApp.dll

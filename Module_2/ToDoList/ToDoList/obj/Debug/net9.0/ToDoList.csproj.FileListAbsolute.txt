@@ -1,0 +1,14 @@
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.exe
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.deps.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.runtimeconfig.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.GeneratedMSBuildEditorConfig.editorconfig
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.AssemblyInfoInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.AssemblyInfo.cs
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.csproj.CoreCompileInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\refint\ToDoList.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.genruntimeconfig.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_2\ToDoList\ToDoList\obj\Debug\net9.0\ref\ToDoList.dll

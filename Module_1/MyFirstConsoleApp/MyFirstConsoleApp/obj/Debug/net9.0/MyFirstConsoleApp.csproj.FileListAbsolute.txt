@@ -1,0 +1,17 @@
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\MyFirstConsoleApp.exe
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\MyFirstConsoleApp.deps.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\MyFirstConsoleApp.runtimeconfig.json
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\MyFirstConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\MyFirstConsoleApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.AssemblyInfoInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.AssemblyInfo.cs
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.csproj.CoreCompileInputs.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\refint\MyFirstConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.pdb
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.genruntimeconfig.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\ref\MyFirstConsoleApp.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\bin\Debug\net9.0\Pastel.dll
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstConsoleApp.csproj.AssemblyReference.cache
+E:\IntelliJ_Workspace\Microsoft_Front_End_Developer_Certificate\Introduction to Programming with C Sharp\Module_1\MyFirstConsoleApp\MyFirstConsoleApp\obj\Debug\net9.0\MyFirstC.EFE0D6BF.Up2Date
