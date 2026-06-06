@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Introduction to Programming with C Sharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj": {}
+    "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Intro_to_Prog_with_CSharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj": {}
   },
   "projects": {
-    "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Introduction to Programming with C Sharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj": {
+    "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Intro_to_Prog_with_CSharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Introduction to Programming with C Sharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
+        "projectUniqueName": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Intro_to_Prog_with_CSharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
         "projectName": "MyFirstConsoleApp",
-        "projectPath": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Introduction to Programming with C Sharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
+        "projectPath": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Intro_to_Prog_with_CSharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
         "packagesPath": "C:\\Users\\smcwilliams\\.nuget\\packages\\",
-        "outputPath": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Introduction to Programming with C Sharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\obj\\",
+        "outputPath": "E:\\IntelliJ_Workspace\\Microsoft_Front_End_Developer_Certificate\\Intro_to_Prog_with_CSharp\\Module_1\\MyFirstConsoleApp\\MyFirstConsoleApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -73,7 +73,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.314/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
